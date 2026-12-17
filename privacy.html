@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy &amp; Offline Security — VectaNest</title>
+  <meta name="description" content="VectaNest Privacy Policy: 100% local offline Windows desktop CAD/CAM nesting software. Zero cloud uploads, zero telemetry, zero hardware-ID tracking." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%2256%22%20height%3D%2256%22%20rx%3D%2214%22%20fill%3D%22%230F172A%22%2F%3E%3Cpath%20d%3D%22M13%2014H35L25%2036H13V14Z%22%20fill%3D%22%233B82F6%22%2F%3E%3Cpath%20d%3D%22M39%2014H51V40L39%2028V14Z%22%20fill%3D%22%2360A5FA%22%2F%3E%3Cpath%20d%3D%22M13%2040H33L51%2050H13V40Z%22%20fill%3D%22%2310B981%22%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2223%22%20r%3D%223.6%22%20fill%3D%22%230F172A%22%2F%3E%3C%2Fsvg%3E" />
+  <style>
+    
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --ink: #0f172a;
+      --ink-2: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --blue: #2563eb;
+      --blue-dark: #1d4ed8;
+      --blue-soft: #eff6ff;
+      --green: #059669;
+      --green-dark: #047857;
+      --green-soft: #ecfdf5;
+      --amber: #d97706;
+      --amber-soft: #fffbeb;
+      --slate-dark: #0f172a;
+      --radius: 14px;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 30px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 20px 50px rgba(15, 23, 42, 0.14);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(15, 23, 42, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 66px;
+      padding: 10px 0;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #f8fafc;
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: -0.02em;
+      text-decoration: none;
+    }
+    .brand:hover { text-decoration: none; opacity: 0.94; }
+    .brand-tag {
+      font-size: 11px;
+      font-weight: 600;
+      color: #93c5fd;
+      background: rgba(59, 130, 246, 0.16);
+      border: 1px solid rgba(96, 165, 250, 0.35);
+      padding: 2px 8px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: #cbd5e1;
+      font-size: 14px;
+      font-weight: 500;
+      padding: 7px 12px;
+      border-radius: 8px;
+      transition: background 0.15s, color 0.15s;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.1);
+      text-decoration: none;
+    }
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--blue);
+      color: #ffffff !important;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 8px 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(37, 99, 235, 0.35);
+      transition: background 0.15s, transform 0.15s;
+    }
+    .nav-cta:hover { background: var(--blue-dark); transform: translateY(-1px); text-decoration: none; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-size: 14.5px;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.15s ease;
+      text-decoration: none;
+    }
+    .btn:hover { text-decoration: none; transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--blue);
+      color: #ffffff;
+      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.25);
+    }
+    .btn-primary:hover { background: var(--blue-dark); }
+    .btn-emerald {
+      background: var(--green);
+      color: #ffffff;
+      box-shadow: 0 6px 18px rgba(5, 150, 105, 0.24);
+    }
+    .btn-emerald:hover { background: var(--green-dark); }
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+    .btn-outline:hover { background: var(--surface-alt); border-color: #94a3b8; }
+
+    /* Badges & Section Headers */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--blue-dark);
+      background: var(--blue-soft);
+      border: 1px solid #bfdbfe;
+      padding: 5px 13px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .section { padding: 72px 0; }
+    .section-alt { background: #ffffff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .section-head { max-width: 780px; margin-bottom: 36px; }
+    .section-head h2 {
+      margin: 0 0 10px;
+      font-size: clamp(26px, 3vw, 34px);
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+    .section-head p {
+      margin: 0;
+      font-size: 16px;
+      color: var(--ink-2);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #0f172a;
+      color: #94a3b8;
+      padding: 44px 0 36px;
+      border-top: 1px solid rgba(148, 163, 184, 0.16);
+      font-size: 14px;
+    }
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .footer-links a { color: #cbd5e1; font-weight: 500; }
+    .footer-links a:hover { color: #ffffff; }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      background: rgba(15, 23, 42, 0.92);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 96vw;
+      max-height: 90vh;
+      border-radius: 12px;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+    .lightbox-close {
+      position: fixed;
+      top: 18px;
+      right: 24px;
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 8px;
+      padding: 6px 14px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    @media (max-width: 820px) {
+      .nav-inner { flex-wrap: wrap; }
+      .nav-cta { display: none; }
+      .section { padding: 48px 0; }
+    }
+  
+
+    .priv-hero {
+      padding: 44px 0 32px;
+      background: linear-gradient(180deg, #eff6ff 0%, #f8fafc 100%);
+      border-bottom: 1px solid var(--border);
+    }
+    .priv-hero h1 { margin: 0 0 8px; font-size: clamp(28px, 3.4vw, 38px); letter-spacing: -0.025em; }
+    .priv-meta { color: var(--muted); font-size: 14px; }
+
+    .sec-cards {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      margin: 28px 0 28px;
+    }
+    .sec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .sec-card .big { font-size: 20px; font-weight: 800; color: var(--green-dark); }
+    .sec-card .ttl { font-size: 13.5px; font-weight: 700; margin-top: 4px; color: var(--ink); }
+    .sec-card .dsc { font-size: 12.5px; color: var(--muted); margin-top: 4px; }
+
+    .legal-doc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 34px 38px;
+      margin-bottom: 56px;
+      box-shadow: var(--shadow-sm);
+    }
+    .legal-doc h2 {
+      margin: 28px 0 10px;
+      font-size: 19px;
+      color: var(--ink);
+      padding-top: 16px;
+      border-top: 1px solid #f1f5f9;
+    }
+    .legal-doc h2:first-of-type { margin-top: 16px; border-top: none; padding-top: 0; }
+    .legal-doc p, .legal-doc li { font-size: 14.8px; color: var(--ink-2); }
+    .legal-doc ul { padding-left: 22px; }
+    .legal-doc li { margin-bottom: 6px; }
+    code {
+      font-family: Consolas, Monaco, monospace;
+      font-size: 12.8px;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      padding: 1px 6px;
+      border-radius: 5px;
+      color: var(--ink);
+    }
+    .summary-box {
+      padding: 16px 20px;
+      border-radius: 10px;
+      background: var(--green-soft);
+      border: 1px solid #a7f3d0;
+      color: #065f46;
+      font-size: 14.8px;
+    }
+
+    @media (max-width: 900px) {
+      .sec-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 560px) {
+      .sec-cards { grid-template-columns: 1fr; }
+      .legal-doc { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <svg width="32" height="32" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#0F172A"/>
+  <path d="M13 14H35L25 36H13V14Z" fill="#3B82F6"/>
+  <path d="M39 14H51V40L39 28V14Z" fill="#60A5FA"/>
+  <path d="M13 40H33L51 50H13V40Z" fill="#10B981"/>
+  <circle cx="22" cy="23" r="3.6" fill="#0F172A"/>
+  <circle cx="45" cy="22" r="2.6" fill="#0F172A"/>
+</svg>
+        <span>VectaNest</span>
+        <span class="brand-tag">v1.0 Windows</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="">Overview</a>
+        <a href="index.html#benchmark">Live Benchmark</a>
+        <a href="index.html#pillars">Features</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="guide.html" class="">User Guide</a>
+        <a href="privacy.html" class="active">Privacy</a>
+      </nav>
+      <a class="nav-cta" href="VectaNest_User_Guide.pdf" target="_blank" rel="noopener">PDF Manual</a>
+    </div>
+  </header>
+
+  <section class="priv-hero">
+    <div class="container">
+      <div class="eyebrow">Zero-Telemetry Architecture</div>
+      <h1>Privacy Policy &amp; Offline Security</h1>
+      <div class="priv-meta">Product: <strong>VectaNest</strong> (Microsoft Store Edition) &middot; Developer: <strong>Namnp</strong> &middot; Effective Date: 2026</div>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="sec-cards">
+      <div class="sec-card">
+        <div class="big">0 Bytes Uploaded</div>
+        <div class="ttl">100% Local Processing</div>
+        <div class="dsc">Your DXF, NC1, DSTV, SVG, and .vnest projects never leave your computer.</div>
+      </div>
+      <div class="sec-card">
+        <div class="big">0 Tracking SDKs</div>
+        <div class="ttl">Zero Telemetry</div>
+        <div class="dsc">No analytics, no advertising SDKs, and no background crash uploaders.</div>
+      </div>
+      <div class="sec-card">
+        <div class="big">0 Hardware IDs</div>
+        <div class="ttl">No Device Fingerprinting</div>
+        <div class="dsc">Trial export quota is stored locally without collecting MAC, CPU, or disk serials.</div>
+      </div>
+      <div class="sec-card">
+        <div class="big">127.0.0.1 Only</div>
+        <div class="ttl">Local AutoCAD Loopback</div>
+        <div class="dsc">Optional AutoCAD Bridge communicates strictly on your local machine.</div>
+      </div>
+    </div>
+
+    <article class="legal-doc">
+      <div class="summary-box">
+        <strong>Plain-Language Summary:</strong> VectaNest is a 100% local, offline Windows desktop application. We do not collect, transmit, sell, rent, or store any personal data, proprietary CAD drawings, nesting layouts, or usage telemetry.
+      </div>
+
+      <h2>1. Zero Data Collection &amp; Local-Only Processing</h2>
+      <ul>
+        <li>All imported files (<code>.dxf</code>, <code>.nc1</code>, <code>.nc</code>, <code>.dstv</code>, <code>.svg</code>, <code>.vnest</code>) and all exported production files (DXF, SVG, PLT, G-Code, XLSX, CSV, PDF) are processed exclusively on your local Windows workstation.</li>
+        <li>VectaNest does not require user registration, a developer account, or an active internet connection to import files, run the nesting solver, save projects, or export layouts.</li>
+        <li>VectaNest contains zero advertising SDKs, zero third-party analytics trackers, and zero remote crash-telemetry uploaders.</li>
+      </ul>
+
+      <h2>2. Local Settings &amp; Privacy-Preserving Free Trial Ledger</h2>
+      <p>
+        VectaNest stores only local user preferences (measurement units, kerf presets, steel density factor, export mode preferences) and the local Free Trial export counter (2 exports/day, up to 8 total) inside your Windows user profile directory. VectaNest does <strong>not</strong> collect, hash, or transmit hardware identifiers (such as MAC addresses, motherboard UUIDs, CPU IDs, or disk serial numbers). This local configuration never leaves your device.
+      </p>
+
+      <h2>3. Microsoft Store Licensing, Subscriptions &amp; In-App Purchases</h2>
+      <p>
+        When you verify license status or purchase an optional Full Edition upgrade (Monthly Subscription, Annual Subscription, or One-Time Lifetime License), VectaNest invokes the official Windows Store API (<code>Windows.Services.Store.StoreContext</code>). All payment processing, invoicing, subscription management, and license validation are handled directly by Microsoft Corporation under the Microsoft Privacy Statement. Namnp does not receive, view, or store your payment details, billing address, or Microsoft account credentials.
+      </p>
+
+      <h2>4. Optional Local AutoCAD Bridge</h2>
+      <p>
+        If you explicitly choose to install and enable the optional AutoCAD Bridge plugin from Settings, communication between VectaNest and your local AutoCAD instance occurs exclusively over local loopback (<code>127.0.0.1</code>) and your local user directory (<code>%USERPROFILE%.vectanestridge</code>). No CAD geometry or drawing metadata is transmitted over any external network.
+      </p>
+
+      <h2>5. Data Retention, Uninstallation &amp; Your Control</h2>
+      <p>
+        Because Namnp operates no remote servers or user databases for VectaNest, we retain zero copies of your data. You maintain complete physical control over your local project files and preferences, and you may delete local configuration files or uninstall VectaNest at any time through Windows Settings.
+      </p>
+
+      <h2>6. Developer Contact</h2>
+      <p>
+        If you have any questions about this Privacy Policy, security architecture, or VectaNest licensing, please contact:<br />
+        <strong>Developer:</strong> Namnp<br />
+        <strong>Email:</strong> <a href="mailto:ngophuongnam1501@gmail.com">ngophuongnam1501@gmail.com</a><br />
+        <strong>Website:</strong> <a href="index.html">VectaNest Official Showcase</a> &middot; <a href="guide.html">User Guide</a>
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div style="color:#f8fafc;font-weight:700;font-size:15px;margin-bottom:4px;">VectaNest — Industrial 2D True-Shape CNC Nesting</div>
+        <div>&copy; 2026 Namnp &middot; Windows 10 / 11 (x64) Microsoft Store Edition &middot; 100% Offline CAD/CAM Engine</div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#benchmark">Benchmark</a>
+        <a href="guide.html">User Guide</a>
+        <a href="VectaNest_User_Guide.pdf" target="_blank" rel="noopener">PDF Manual</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="mailto:ngophuongnam1501@gmail.com">Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
