@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:10.144
+Welcome to VectaNest, a high-precision 2D CAD and CAM nesting workstation engineered for structural steel and sheet-metal fabrication.
+
+2
+00:00:10.594 --> 00:00:39.859
+VectaNest gives you flexible ways to bring parts in: import DXF or SVG files, drag and drop straight onto the workspace, pick live from AutoCAD, or load native DSTV NC1 files directly from Tekla Structures and Advance Steel. Watch how NC1 import automatically reads outer contours, cutouts, bolt holes, piece marks, and piece quantities straight from the ST header, with automatic folder sorting when plate thicknesses differ.
+
+3
+00:00:40.309 --> 00:01:00.479
+You can also import standard multi-part DXF drawings at exact one-to-one scale, bulk-update quantities from Excel with Paste Qty, and define stock plates either by rectangular dimensions, custom CAD remnant DXFs, or live AutoCAD selection—complete with steel grade and thickness for automatic weight calculations.
+
+4
+00:01:00.929 --> 00:01:17.420
+Working directly inside AutoCAD? Click Pick Parts in AutoCAD to launch the live VN_PART bridge. Simply drag a selection window across your drawing—all ninety-five bolted steel parts are transferred at exact one-to-one scale in a single step.
+
+5
+00:01:17.870 --> 00:01:29.953
+Next, run VN_STOCK to capture your twelve-meter stock plate boundary straight from Model Space, assign sheet quantity, material grade, and plate thickness, and your job is ready to nest.
+
+6
+00:01:33.500 --> 00:01:51.448
+Hit Start Nest to launch VectaNest's continuous multi-core true-shape NFP engine. With no arbitrary time limits, parallel workers evaluate rotated and interlocked arrangements live, streaming ranked candidates to the Results strip until every part packs onto a single plate.
+
+7
+00:01:53.886 --> 00:02:09.961
+All ninety-five structural parts and five hundred fifty-six bolt holes lock onto one single sheet at eighty-six point three percent material utilization. Stop anytime to zoom smoothly up to three thousand percent and inspect any placed part.
+
+8
+00:02:10.411 --> 00:02:33.842
+When you are ready for production, open Export to choose from eight shop-floor formats: Combined or Split-per-Sheet CNC DXF, One-Click AutoCAD Insert, color-coded Laser SVG, HPGL plotter files, printable Workshop PDFs, Excel CSV BOM reports, plus high-resolution PNG blueprints and ERP JSON coordinates.
+
+9
+00:02:34.292 --> 00:02:44.707
+Click Insert Directly into AutoCAD to stream the finished layout straight into Model Space with a live placement preview, landing on clean native CNC layers.
+
+10
+00:02:46.069 --> 00:03:03.040
+Need full fabrication documentation? Toggle Include Title Block and Summary & Weight in Settings to export a ready-to-issue engineering DXF complete with an ISO drawing frame, utilization metrics, and an automatically calculated steel mass schedule.
